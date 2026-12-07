@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Стефания Чернова — сайт-визитка</title>
+  <meta name="description" content="Сайт-визитка студентки курса веб-разработки: обо мне, проекты и контакты.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="На главную">СЧ</a>
+      <nav aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#projects">Проекты</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Первый экран -->
+    <section class="hero" id="top">
+      <div class="container hero-inner">
+        <div class="avatar" aria-hidden="true">СЧ</div>
+        <div>
+          <p class="eyebrow">Студентка магистратуры · курс веб-разработки</p>
+          <h1>Стефания Чернова</h1>
+          <p class="lead">
+            Изучаю веб-разработку: от HTML и CSS до Python-приложений
+            на Gradio. Люблю, когда сложные вещи выглядят просто.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Мои проекты</a>
+            <a class="btn btn-ghost" href="#contacts">Связаться</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2>Обо мне</h2>
+        <div class="about-grid">
+          <p>
+            Я учусь на втором курсе магистратуры и прохожу практику по веб-разработке.
+            Мне интересно, как устроены сайты: где выполняется код,
+            что происходит после нажатия кнопки и как опубликовать
+            проект, чтобы его увидели другие.
+          </p>
+          <div>
+            <h3>Навыки</h3>
+            <ul class="chips" aria-label="Навыки">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Git</li>
+              <li>Python</li>
+              <li>Gradio</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Проекты -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <h2>Проекты</h2>
+
+        <div class="cards">
+          <article class="card">
+            <span class="badge badge-study">Учёба</span>
+            <h3>Генератор лабиринтов</h3>
+            <p>
+              Python-приложение на Gradio: строит случайный лабиринт
+              алгоритмом DFS и находит кратчайший путь поиском в ширину.
+              Опубликовано в Hugging Face Spaces.
+            </p>
+            <ul class="tags" aria-label="Технологии">
+              <li>Python</li><li>Gradio</li><li>HF Spaces</li>
+            </ul>
+            <a class="card-link" href="https://huggingface.co/spaces/HF_USER/SPACE_NAME">Открыть приложение →</a>
+          </article>
+
+          <article class="card">
+            <span class="badge badge-hobby">Хобби</span>
+            <h3>Фотопрогулки по городу</h3>
+            <p>
+              Собираю маршруты для неспешных прогулок с фотоаппаратом:
+              дворы, мосты, необычная архитектура и лучшие точки
+              для съёмки на закате.
+            </p>
+            <ul class="tags" aria-label="Темы">
+              <li>Фото</li><li>Маршруты</li><li>Город</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section" id="contacts">
+      <div class="container">
+        <h2>Контакты</h2>
+        <p>Буду рада обратной связи по проектам и предложениям о совместной учёбе.</p>
+        <ul class="contacts">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:stvychernova@edu.hse.ru">stvychernova@edu.hse.ru</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/steffiprog">github.com/steffiprog</a>
+          </li>
+          <li>
+            <span class="contact-label">Telegram</span>
+            <a href="https://t.me/svevindur">@svevindur</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Стефания Чернова · Размещено на GitHub Pages</p>
+    </div>
+  </footer>
+</body>
+</html>
