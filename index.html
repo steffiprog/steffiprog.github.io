@@ -20,6 +20,9 @@
           <li><a href="#contacts">Контакты</a></li>
         </ul>
       </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" hidden>
+        Тёмная тема
+      </button>
     </div>
   </header>
 
@@ -73,8 +76,22 @@
       <div class="container">
         <h2>Проекты</h2>
 
+        <!-- Панель фильтра. Без JavaScript скрыта (hidden), script.js её показывает. -->
+        <div class="toolbar" data-filter-toolbar hidden>
+          <div class="filter-group" role="group" aria-label="Фильтр по категории">
+            <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">Все</button>
+            <button class="filter-btn" type="button" data-filter="study" aria-pressed="false">Учёба</button>
+            <button class="filter-btn" type="button" data-filter="hobby" aria-pressed="false">Хобби</button>
+          </div>
+          <label class="search">
+            <span class="visually-hidden">Поиск по проектам</span>
+            <input type="search" data-filter-search placeholder="Поиск: Python, фото…" maxlength="40" autocomplete="off">
+          </label>
+        </div>
+        <p class="filter-count" data-filter-count aria-live="polite"></p>
+
         <div class="cards">
-          <article class="card">
+          <article class="card" data-category="study">
             <span class="badge badge-study">Учёба</span>
             <h3>Генератор лабиринтов</h3>
             <p>
@@ -88,7 +105,21 @@
             <a class="card-link" href="https://huggingface.co/spaces/HF_USER/SPACE_NAME">Открыть приложение →</a>
           </article>
 
-          <article class="card">
+          <article class="card" data-category="study">
+            <span class="badge badge-study">Учёба</span>
+            <h3>Этот сайт-визитка</h3>
+            <p>
+              Адаптивная страница на HTML и CSS, опубликованная через
+              GitHub Pages. Вторым коммитом добавлен JavaScript:
+              фильтр проектов, поиск и переключатель темы.
+            </p>
+            <ul class="tags" aria-label="Технологии">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li>
+            </ul>
+            <a class="card-link" href="https://github.com/steffiprog/steffiprog.github.io">Исходный код →</a>
+          </article>
+
+          <article class="card" data-category="hobby">
             <span class="badge badge-hobby">Хобби</span>
             <h3>Фотопрогулки по городу</h3>
             <p>
@@ -100,6 +131,11 @@
               <li>Фото</li><li>Маршруты</li><li>Город</li>
             </ul>
           </article>
+        </div>
+
+        <div class="empty-state" data-filter-empty hidden>
+          <p>Нет проектов, подходящих под выбранный фильтр.</p>
+          <button class="btn btn-ghost" type="button" data-filter-reset>Сбросить фильтр</button>
         </div>
       </div>
     </section>
@@ -132,5 +168,7 @@
       <p>© 2026 Стефания Чернова · Размещено на GitHub Pages</p>
     </div>
   </footer>
+
+  <script src="script.js" defer></script>
 </body>
 </html>
